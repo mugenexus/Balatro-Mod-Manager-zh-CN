@@ -1,0 +1,8 @@
+{
+  "name": "Balatro Mod Manager Chinese Patch",
+  "target": "Balatro Mod Manager",
+  "targetVersion": "0.4.1",
+  "patchedFile": "BMM.zh-CN.exe",
+  "defaultInstallDir": "C:\\app\\Balatro Mod Manager",
+  "sha256": "1DE74B5A1003D178B513A29C8195D5A20014B75241111F958BC290C1B947EA2E"
+}
